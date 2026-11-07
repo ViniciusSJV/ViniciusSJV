@@ -26,17 +26,25 @@ Também gosto de jogos, simulações e ficção científica — especialmente *S
 
 ### 📚 [Librarian](https://github.com/ViniciusSJV/librarian)
 
-Um bibliotecário de evidências desenvolvido em Rust, inspirado no Bibliotecário de *Snow Crash*.
+Um bibliotecário de evidências desenvolvido em Rust, inspirado no Bibliotecário de Snow Crash.
 
-O objetivo é organizar informações, preservar suas fontes e construir consultas rastreáveis, permitindo verificar de onde vêm as afirmações utilizadas por uma IA.
+O objetivo é condensar fatos a partir de vapores de nuances: organizar informações, preservar suas origens e construir conjuntos de evidências verificáveis, permitindo que uma IA investigue, explique e formule hipóteses sem perder a rastreabilidade das informações utilizadas.
 
-A arquitetura separa duas responsabilidades:
+Sua arquitetura separa responsabilidades em três camadas:
 
-> **Graph Engine → testa sem explicar.**
->
-> **LLM Engine → explica sem interpretar.**
+Graph Engine → identifica e testa relações sem explicar.
 
-O Graph Engine trabalha com referências, linhas, hashes e registros de captura. A camada de IA utiliza as evidências recuperadas para investigar, explicar e propor hipóteses, sem substituir a validação.
+Evidence Builder → seleciona, organiza e estrutura evidências.
+
+LLM Engine → investiga e explica sem substituir os fatos por interpretações não verificadas.
+
+O Graph Engine trabalha com estruturas, referências, símbolos, linhas, hashes e registros de captura, estabelecendo relações rastreáveis entre as informações.
+
+O Evidence Builder transforma essas relações em conjuntos organizados de evidências, preservando a origem, a seleção e os critérios utilizados na construção de cada consulta.
+
+A camada de IA recebe esse material para investigar, explicar e propor hipóteses. Suas respostas permanecem vinculadas às evidências disponíveis, sem assumir que uma inferência é um fato.
+
+O objetivo não é fazer a IA saber mais, mas dar a ela melhores condições para distinguir o que é fato, o que é evidência e o que ainda precisa ser investigado.
 
 ### 🎨 [Renderer](https://github.com/ViniciusSJV/renderer)
 
