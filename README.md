@@ -4,7 +4,7 @@ Desenvolvedor com experiência em backend, arquitetura de sistemas e engenharia 
 
 Tenho interesse em arquitetura orientada a contexto, performance, IA aplicada ao desenvolvimento e sistemas capazes de trabalhar com informações rastreáveis e evidências verificáveis.
 
-Atualmente, dedico boa parte do meu tempo a projetos próprios envolvendo Rust, renderização gráfica e IA local.
+Atualmente, dedico boa parte do meu tempo a projetos próprios envolvendo Rust, renderização gráfica, IA local e agentes de IA.
 
 Também gosto de jogos, simulações e ficção científica — especialmente *Snow Crash*, *Duna*, *Fundação* e as obras de Isaac Asimov.
 
@@ -14,7 +14,7 @@ Também gosto de jogos, simulações e ficção científica — especialmente *S
 
 - **Linguagens:** C# | Python | Java | Rust 🦀 | JavaScript | TypeScript
 - **Arquitetura:** DDD | Context Boundaries | APIs REST | Arquitetura orientada a eventos | Kafka
-- **IA:** Ollama | Qwen | DeepSeek | LLMs locais | LangChain | LangGraph
+- **IA:** Ollama | Qwen | DeepSeek | LLMs locais | LangChain | LangGraph | Agentes e skills para Claude Code, Codex e Cursor
 - **Engenharia de evidências:** Graph Engine | rastreabilidade | hashes | validação determinística
 - **Bancos de dados:** PostgreSQL | MySQL
 - **Infraestrutura:** Docker | Kubernetes | Terraform | Linux | CI/CD
@@ -30,27 +30,29 @@ Um bibliotecário de evidências desenvolvido em Rust, inspirado no Bibliotecár
 
 O objetivo é condensar fatos a partir de vapores de nuances: organizar informações, preservar suas origens e construir conjuntos de evidências verificáveis, permitindo que uma IA investigue, explique e formule hipóteses sem perder a rastreabilidade das informações utilizadas.
 
+O Librarian está se tornando uma **infraestrutura independente de evidências**: um núcleo em Rust que qualquer agente ou aplicação pode consultar. O foco agora é mapear os **workflows** de qualquer sistema — por exemplo, o caminho de uma requisição da API até a tabela no banco — e entregar esses fatos, já verificados, para quem precisar deles.
+
 Sua arquitetura separa responsabilidades em três camadas:
 
-Graph Engine → identifica e testa relações sem explicar.
+- **Graph Engine** → identifica e testa relações sem explicar. Trabalha com estruturas, referências, símbolos, linhas, hashes e registros de captura.
+- **Evidence Builder** → seleciona, organiza e estrutura evidências, preservando a origem, a seleção e os critérios de cada consulta.
+- **LLM Engine** → investiga e explica sem substituir os fatos por interpretações não verificadas.
 
-Evidence Builder → seleciona, organiza e estrutura evidências.
-
-LLM Engine → investiga e explica sem substituir os fatos por interpretações não verificadas.
-
-O Graph Engine trabalha com estruturas, referências, símbolos, linhas, hashes e registros de captura, estabelecendo relações rastreáveis entre as informações.
-
-O Evidence Builder transforma essas relações em conjuntos organizados de evidências, preservando a origem, a seleção e os critérios utilizados na construção de cada consulta.
-
-A camada de IA recebe esse material para investigar, explicar e propor hipóteses. Suas respostas permanecem vinculadas às evidências disponíveis, sem assumir que uma inferência é um fato.
+**Próximos passos:** agentes construídos sobre o Librarian. Um deles mapeia os workflows de um sistema a partir de fatos aprovados pelo usuário; o outro transforma esse mapa em documentação para humanos, com fluxogramas. A motivação é um problema comum nas empresas: o conhecimento de um sistema concentrado em uma única pessoa.
 
 O objetivo não é fazer a IA saber mais, mas dar a ela melhores condições para distinguir o que é fato, o que é evidência e o que ainda precisa ser investigado.
+
+### 🍎 [Elementary School Teacher](https://github.com/ViniciusSJV/elementary-school-teacher)
+
+Uma skill open source para agentes de IA que explica código, projetos e workflows de forma simples, como um sênior paciente que faz qualquer pessoa entender.
+
+Visão geral primeiro, passos curtos, jargão só quando necessário — e sempre explicado. Simplifica, mas nunca mente. Tem três níveis de profundidade (*kid*, *newcomer* e *junior*) e funciona no Claude Code, Codex, Cursor e Windsurf.
 
 ### 🎨 [Renderer](https://github.com/ViniciusSJV/renderer)
 
 Motor de Ray Tracing desenvolvido em Rust, baseado no livro *The Ray Tracer Challenge*, de Jamis Buck.
 
-Além de estudar os fundamentos da renderização gráfica, utilizo o projeto como laboratório para experimentar algoritmos, otimizações de CPU e técnicas de medição de desempenho.
+Além de estudar os fundamentos da renderização gráfica, utilizo o projeto como laboratório para experimentar algoritmos, otimizações de CPU e técnicas de medição de desempenho. Ele também serve de campo de testes para o Librarian.
 
 ### ♟️ [Xadrez Angular](https://github.com/ViniciusSJV/xadrez-angular)
 
@@ -77,6 +79,7 @@ Aplicação backend utilizando Flask e MySQL.
 ## 🧩 Estudos e explorações
 
 - IA local aplicada à engenharia de software, investigação e análise de código.
+- Agentes de IA que investigam e documentam sistemas a partir de evidências verificáveis.
 - Arquiteturas orientadas a contexto e organização de conhecimento.
 - Orquestração de LLMs e agentes com LangGraph.
 - Algoritmos de roteirização logística com GraphHopper e JSprit.
