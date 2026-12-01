@@ -1,19 +1,56 @@
 # João Vinicius
 
-Engenheiro de Software Sênior focado em backend, arquitetura de sistemas, performance e ferramentas de IA.
+**Engenheiro de Software Sênior** · Backend · Arquitetura de sistemas · Performance · Ferramentas de IA
+
+Trabalho principalmente com C#, Python e Java. Nos projetos pessoais, uso Rust para explorar renderização gráfica, simulações e infraestrutura para agentes de IA.
 
 ---
 
-### Projects
+### Em foco: Librarian
 
-| **Project** | **Description** |
+> Um hub de evidências sobre código para agentes de IA.
+
+Agentes que leem código costumam *supor* como as partes se ligam. O [Librarian](https://github.com/ViniciusSJV/librarian) liga as chamadas como um compilador faria e entrega ao agente apenas o que se sustenta, deixando explícito o que não se sustenta.
+
+- **Ligações com grau de certeza** (Rust e Python):
+  - **linha cheia**: a ligação é afirmada pelo tipo;
+  - **linha tracejada**: pode ser A ou B;
+  - **lacuna**: não há evidência suficiente.
+- **Perguntas em linguagem natural**: encontra os nós de entrada no grafo, percorre os caminhos e entrega ao agente as fichas, os fatos validados, o workflow inteiro ou só os nós relevantes. Sempre com selos, lacunas e o que ficou de fora.
+- **Humano no circuito**: quando falta evidência, o agente pede mais até três vezes. Sem resposta, uma pessoa decide, e o fato validado vai para o acervo, reaproveitado nas próximas perguntas.
+- **Núcleo sem LLM**: não interpreta, não executa, não propõe. Impacto, performance, segurança/LGPD e documentação ficam com os agentes que consomem as evidências.
+
+`Status: em desenvolvimento`
+
+---
+
+### Projetos
+
+**IA e ferramentas**
+
+| Projeto | Descrição |
 |---|---|
-| [Librarian](https://github.com/ViniciusSJV/librarian) | Engenharia de Conhecimento e Evidências para Agentes de IA. |
+| [Librarian](https://github.com/ViniciusSJV/librarian) | Engenharia de conhecimento e evidências sobre código para agentes de IA. |
 | [Elementary School Teacher](https://github.com/ViniciusSJV/elementary-school-teacher) | Skill open source para explicar código e workflows em diferentes níveis de profundidade. |
-| [Renderer](https://github.com/ViniciusSJV/renderer) | Ray tracer em Rust, explorando renderização gráfica, algoritmos e otimização de CPU. |
-| [Xadrez Angular](https://github.com/ViniciusSJV/xadrez-angular) | Jogo de xadrez desenvolvido com Angular. |
-| [Game of Life](https://github.com/ViniciusSJV/game-of-life-WebassemblyPlusRust) | Implementação do Jogo da Vida de Conway com Rust e WebAssembly. |
-| [Rusty Checkers](https://github.com/ViniciusSJV/rustycheckers) | Jogo de damas desenvolvido em Rust, com foco em lógica e desempenho. |
+
+**Gráficos e simulação**
+
+| Projeto | Descrição |
+|---|---|
+| [Renderer](https://github.com/ViniciusSJV/renderer) | Ray tracer em Rust: renderização gráfica, algoritmos e otimização de CPU. |
+| [Game of Life](https://github.com/ViniciusSJV/game-of-life-WebassemblyPlusRust) | Jogo da Vida de Conway com Rust e WebAssembly. |
+
+**Jogos**
+
+| Projeto | Descrição |
+|---|---|
+| [Rusty Checkers](https://github.com/ViniciusSJV/rustycheckers) | Jogo de damas em Rust, com foco em lógica e desempenho. |
+| [Xadrez Angular](https://github.com/ViniciusSJV/xadrez-angular) | Jogo de xadrez com Angular. |
+
+**Web e backend**
+
+| Projeto | Descrição |
+|---|---|
 | [Static Map](https://github.com/ViniciusSJV/static-map) | Geração de mapas estáticos com marcações personalizadas. |
 | [Flask + MySQL](https://github.com/ViniciusSJV/flask-python-with-mysql) | Aplicação backend com Python, Flask e MySQL. |
 
@@ -21,10 +58,15 @@ Engenheiro de Software Sênior focado em backend, arquitetura de sistemas, perfo
 
 ### Stack
 
-C# · Python · Java · Rust · JavaScript · TypeScript · PostgreSQL · MySQL · Docker · Kubernetes · Terraform · Ollama · LangGraph
+| | |
+|---|---|
+| **Linguagens** | C# · Python · Java · Rust · JavaScript · TypeScript |
+| **Dados** | PostgreSQL · MySQL |
+| **Infra** | Docker · Kubernetes · Terraform |
+| **IA** | Ollama · LangGraph |
 
 ---
 
-### Links
+### Contato
 
 [GitHub](https://github.com/ViniciusSJV) · [GitLab](https://gitlab.com/joao.souza4) · [CodePen](https://codepen.io/viniciusSouza) · [Shadertoy](https://www.shadertoy.com/user/Vinicius_Jesus) · [E-mail](mailto:beatles.stz25@gmail.com)
