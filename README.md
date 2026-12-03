@@ -74,4 +74,4 @@ Agentes que leem código costumam *supor* como as partes se ligam. O [Librarian]
 
 ### Contato
 
-[GitHub](https://github.com/ViniciusSJV) · [GitLab](https://gitlab.com/joao.souza4) · [CodePen](https://codepen.io/viniciusSouza) · [Shadertoy](https://www.shadertoy.com/user/Vinicius_Jesus) · [E-mail](mailto:beatles.stz25@gmail.com)
+[GitHub](https://github.com/ViniciusSJV) · [Instagram](https://www.instagram.com/vinicius_jvs/) · [CodePen](https://codepen.io/viniciusSouza) · [Shadertoy](https://www.shadertoy.com/user/Vinicius_Jesus) · [E-mail](mailto:beatles.stz25@gmail.com)
