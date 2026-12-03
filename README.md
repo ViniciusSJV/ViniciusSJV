@@ -16,6 +16,11 @@ Agentes que leem código costumam *supor* como as partes se ligam. O [Librarian]
   - **linha cheia**: a ligação é afirmada pelo tipo;
   - **linha tracejada**: pode ser A ou B;
   - **lacuna**: não há evidência suficiente.
+- **Honesto sobre o que não sabe**: quando não consegue ler algo, diz o quê e por quê, em vez de ficar calado.
+  - um arquivo com erro de sintaxe não derruba a pergunta: vira um aviso com o caminho e a mensagem;
+  - no Python, quando o leitor não distingue a escrita de um campo, a resposta é "não consigo ver", nunca "ninguém escreve";
+  - cada aviso tem um nome fixo, num catálogo fechado e versionado; o agente que recebe um nome desconhecido o trata como lacuna, nunca como "nada a declarar";
+  - fato aprovado por agente sai com esse selo; o selo de "revisado por pessoa" só aparece com prova de que foi uma pessoa.
 - **Perguntas em linguagem natural**: encontra os nós de entrada no grafo, percorre os caminhos e entrega ao agente as fichas, os fatos validados, o workflow inteiro ou só os nós relevantes. Sempre com selos, lacunas e o que ficou de fora.
 - **Humano no circuito**: quando falta evidência, o agente pede mais até três vezes. Sem resposta, uma pessoa decide, e o fato validado vai para o acervo, reaproveitado nas próximas perguntas.
 - **Núcleo sem LLM**: não interpreta, não executa, não propõe. Impacto, performance, segurança/LGPD e documentação ficam com os agentes que consomem as evidências.
